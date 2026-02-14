@@ -1,0 +1,14 @@
+require("@nomicfoundation/hardhat-ethers");
+
+module.exports = {
+  solidity: {
+    version: "0.8.20",
+    settings: {
+      optimizer: {
+        enabled: true,
+        runs: 50,
+      },
+      evmVersion: "paris",
+    },
+  },
+};
